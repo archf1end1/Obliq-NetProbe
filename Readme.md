@@ -1,8 +1,8 @@
 # Obliq Port Scanner
 
-A simple educational TCP port scanner written in C++.
+A simple TCP port scanner written in C++.
 
-This project is part of the early groundwork for a Mini-Shodan style recon tool under the **Obliq** offensive cybersecurity and surveillance roadmap.
+This project is part of the early groundwork for a Mini-Shodan style recon tool under the **Obliq** offensive cybersecurity and surveillance tools.
 
 > ⚠️ This project is in an early stage.  
 > It currently performs a basic sequential TCP connect scan on ports **1–1024** for a single IPv4 address.
@@ -24,7 +24,7 @@ This project is part of the early groundwork for a Mini-Shodan style recon tool 
 
 Requires a C++17-compatible compiler (e.g., g++):
 ```bash
-g++ -std=c++17 -O2 src/scanner.cpp -o scanner
+g++ -std=c++17 -O2 src/microprog1.cpp -o scanner
 ```
 
 ## Usage
